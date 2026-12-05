@@ -1,5 +1,5 @@
 # Hello, welcome to my profile!
 
-I'm currently a second year master's student, studying distributed and high performance computing in France.
+I just got done with my master's degree, during which I was studying distributed and high performance computing in France.
 
-I'm also very interested in compilers and language analysis tools. I'm currently trying to learn more about code generation and optimization techniques.
+I'm also interested in compilers and language analysis tools. I've been trying to learn more about code generation and optimization techniques.
